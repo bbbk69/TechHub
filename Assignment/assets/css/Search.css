@@ -1,0 +1,23 @@
+﻿.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+/* Product Layout */
+.card-img-top {
+    object-fit: cover;
+}
+
+.card-body .fw-bolder {
+    display: block;
+    text-align: left; /* Align text to the left */
+    font-size: 14px;
+}
+
+.product-name{
+    padding-bottom:10px;
+}

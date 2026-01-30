@@ -1,0 +1,123 @@
+﻿/* General container settings */
+
+
+/* Product Image */
+.product-image {
+    border-radius: 10px;
+    
+}
+
+/* Product Name */
+.product-name {
+    font-size: 36px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Product Price */
+.product-price {
+    font-size: 28px;
+    color: #28a745;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Product Description */
+.product-description h5 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-description label {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Quantity Input */
+.product-quantity h5 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-quantity .form-control {
+    font-size: 16px;
+    padding: 8px;
+}
+
+
+.product-details-btn {
+    font-size: 18px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Rating Css */
+.rating-container {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.rating-heading {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Average Rating Display */
+.average-rating {
+    font-size: 28px;
+    color: #333;
+    font-weight: bold;
+    margin-right: 15px;
+    vertical-align: middle;
+}
+
+.rating-text {
+    font-size: 16px;
+    color: #666;
+    margin-left: 10px;
+}
+
+/* Review Input */
+.review-input {
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 16px;
+    margin-top: 20px;
+    resize: vertical;
+    min-height: 100px;
+}
+
+    .review-input:focus {
+        border-color: #28a745;
+        box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+    }
+
+/* Submit Button */
+.submit-review-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+    .submit-review-btn:hover {
+        background-color: #218838;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    }
+
