@@ -282,7 +282,7 @@ namespace Assignment
                 }
 
                 // Create Stripe session
-                StripeConfiguration.ApiKey = "sk_test_51QnF2FGDqvpiYChVYCQxB2eZCs1xvIapoXZiwFCuN1BKqCqnJOHZKeNocNCc7157a7D2WubFVm8P4uo8Qw8S01JJ00wAWs1TVA"; // Replace with your Stripe Secret Key
+               // StripeConfiguration.ApiKey = ""; // Replace with your Stripe Secret Key
 
                 var options = new SessionCreateOptions
                 {
